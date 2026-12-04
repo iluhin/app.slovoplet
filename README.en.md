@@ -27,10 +27,23 @@ Enter a five-letter word — the game colors each letter:
 | 🟦 | the letter is in the word, but in a different place |
 | ⬜ | the letter is not in the word |
 
-You have five attempts. There are two modes: «Случайное слово» (Random Word)
-and «Слово дня» (Word of the Day) — the same word for everyone until midnight.
-Games count toward the overall leaderboard if you have created a profile;
-you can also play as a guest.
+You have five attempts. Modes:
+
+- **Random word** — a new word every game. Wins, streaks and times count
+  toward the leaderboard if you have created a profile; you can also play
+  as a guest.
+- **Duel** — two players guess the same word at the same time. Above the
+  board you see your opponent's bar: their attempts as colours only, without
+  letters. Whoever guesses in fewer attempts wins; on a tie, the faster one.
+  Quick match with a random opponent or a table for a friend by link,
+  rematch and a separate duel rating.
+- **Friends** — pick your own word and send the link: the table shows which
+  of your friends is the sharpest, and the winner can get a prize — a note
+  or a medal on their profile.
+
+The dictionary is family-friendly: no words about alcohol, drugs or
+violence, no swear words or slurs, and player names are checked for
+rudeness.
 
 ## Themes
 
@@ -46,7 +59,7 @@ Eight themes: six calm colour schemes and two with character.
   database — no location permission, and your address is passed to no one
   ([details](https://5bukv.iluh.in/privacy.html)).
 
-Both are on the website now and come to the app with version 2.8.
+Both themes are on the website and in the app.
 
 ## Android app
 
@@ -67,9 +80,11 @@ Both are on the website now and come to the app with version 2.8.
 - **Opens on a home screen that invites you to play.** One screen: a question,
   a button and three navigation links. An unfinished game opens immediately,
   with no extra steps.
-- **Nothing extra.** About 600 KB, with no ads or trackers. The game does not
+- **Nothing extra.** Under 1 MB, with no ads or trackers. The game does not
   request any permissions you have to grant — no camera, contacts, location
   or package installation permissions.
+- **Links open in the game.** A duel link or a friend's word opens straight
+  in the app, and «Send» opens the system share sheet.
 - **Requires** Android 7.0 or later.
 
 Get the file from the [releases page](../../releases) or directly

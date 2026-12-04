@@ -27,10 +27,23 @@ Introduce una palabra de cinco letras y el juego coloreará cada letra:
 | 🟦 | la letra aparece en la palabra, pero en otro lugar |
 | ⬜ | la letra no aparece en la palabra |
 
-Tienes cinco intentos. Hay dos modos: «Случайное слово» (Palabra aleatoria)
-y «Слово дня» (Palabra del día), la misma para todos hasta medianoche.
-Las partidas cuentan para la clasificación general si has creado un perfil;
-también puedes jugar como invitado.
+Tienes cinco intentos. Modos:
+
+- **Palabra aleatoria** — una palabra nueva en cada partida. Las victorias,
+  las rachas y los tiempos cuentan para la clasificación si has creado un
+  perfil; también puedes jugar como invitado.
+- **Duelo** — dos jugadores adivinan la misma palabra a la vez. Sobre el
+  tablero ves la barra del rival: sus intentos solo en colores, sin letras.
+  Gana quien acierta en menos intentos; en caso de empate, el más rápido.
+  Partida rápida con un rival al azar o una mesa para un amigo por enlace,
+  revancha y una clasificación propia de duelos.
+- **Amigos** — elige tu propia palabra y envía el enlace: la tabla mostrará
+  cuál de tus amigos es el más culto, y al primer puesto se le puede dar un
+  premio: una dedicatoria o una medalla en el perfil.
+
+El diccionario es apto para toda la familia: no hay palabras sobre alcohol,
+drogas o violencia, ni palabrotas ni insultos, y los nombres de los
+jugadores se revisan para evitar groserías.
 
 ## Temas
 
@@ -46,7 +59,7 @@ Ocho temas: seis esquemas de color tranquilos y dos con carácter.
   servidor con su propia base de datos, sin pedir la ubicación y sin
   enviar tu dirección a nadie ([detalles](https://5bukv.iluh.in/privacy.html)).
 
-Ambos ya están en el sitio web y llegarán a la aplicación con la versión 2.8.
+Ambos temas están en el sitio web y en la aplicación.
 
 ## Aplicación para Android
 
@@ -68,9 +81,12 @@ Ambos ya están en el sitio web y llegarán a la aplicación con la versión 2.8
 - **Se abre en una pantalla de inicio que invita a jugar.** Una sola pantalla:
   una pregunta, un botón y tres enlaces de navegación. Las partidas sin terminar
   se abren directamente, sin pasos adicionales.
-- **Nada de más.** Unos 600 KB, sin publicidad ni rastreadores. El juego no
+- **Nada de más.** Menos de 1 MB, sin publicidad ni rastreadores. El juego no
   solicita ningún permiso que tengas que conceder: ni cámara, ni contactos,
   ni ubicación, ni instalación de paquetes.
+- **Los enlaces se abren en el juego.** El enlace a un duelo o a la palabra
+  de un amigo abre directamente la aplicación, y «Enviar» abre el menú del
+  sistema para compartir.
 - **Requiere** Android 7.0 o posterior.
 
 Descarga el archivo de la [página de versiones](../../releases) o directamente
