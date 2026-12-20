@@ -1,0 +1,89 @@
+# Подпись APK «Словоплёта» ключом владельца.
+#
+# Actions → «Подпись APK» → Run workflow. Берёт неподписанный файл из
+# apk/unsigned/, подписывает ключом из секретов, сверяет сертификат с
+# выпущенными версиями (иначе обновление не встанет поверх игры) и кладёт
+# подписанный файл в apk/. Он же доступен в артефактах запуска.
+#
+# Репозиторий публичный, поэтому минуты Actions здесь бесплатные.
+#
+# Секреты (Settings → Secrets and variables → Actions):
+#   APK_KEYSTORE_B64    fiveletters.jks в base64 (одной строкой)
+#   APK_STORE_PASSWORD  пароль хранилища
+#   APK_KEY_ALIAS       (необязательно) псевдоним, по умолчанию fiveletters
+#   APK_KEY_PASSWORD    (необязательно) пароль ключа, по умолчанию как у хранилища
+#
+# Ключ живёт только во временной папке раннера и удаляется в конце.
+name: Подпись APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: 'Неподписанный файл, например apk/unsigned/slovoplet-2.8.4-31-unsigned.apk'
+        required: true
+        default: 'apk/unsigned/slovoplet-2.8.4-31-unsigned.apk'
+
+permissions:
+  contents: write
+
+env:
+  # SHA-256 сертификата выпущенных версий (CN=Ilya Anisimov, O=iluh.in, C=RU)
+  CERT_SHA256: 2da8c0b059d20af21ba8c2ee6c0fa7e624802deb47bc5e55bc7253cc6be366c7
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Подписать
+        id: sign
+        env:
+          IN: ${{ inputs.file }}
+          KS_B64: ${{ secrets.APK_KEYSTORE_B64 }}
+          STORE_PASS: ${{ secrets.APK_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.APK_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.APK_KEY_PASSWORD }}
+        run: |
+          case "$IN" in apk/unsigned/*.apk) ;; *) echo "::error::файл должен лежать в apk/unsigned/"; exit 1 ;; esac
+          test -f "$IN" || { echo "::error::нет файла $IN"; exit 1; }
+          if [ -z "$KS_B64" ] || [ -z "$STORE_PASS" ]; then
+            echo "::error::нет секретов APK_KEYSTORE_B64 / APK_STORE_PASSWORD"; exit 1
+          fi
+          BT="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)"
+          KS="$RUNNER_TEMP/release.jks"
+          printf '%s' "$KS_B64" | tr -d ' \r\n' | base64 -d > "$KS"
+          OUT="apk/$(basename "$IN" | sed 's/-unsigned\.apk$/.apk/')"
+          "$BT/zipalign" -p -f 4 "$IN" "$RUNNER_TEMP/aligned.apk"
+          STORE_PASS="$STORE_PASS" KEY_PASS="${KEY_PASS:-$STORE_PASS}" \
+          "$BT/apksigner" sign --ks "$KS" --ks-key-alias "${KEY_ALIAS:-fiveletters}" \
+            --ks-pass env:STORE_PASS --key-pass env:KEY_PASS \
+            --out "$OUT" "$RUNNER_TEMP/aligned.apk"
+          rm -f "$KS"
+          "$BT/apksigner" verify --print-certs "$OUT" | tee certs.txt
+          grep -qi "SHA-256 digest: $CERT_SHA256" certs.txt || {
+            rm -f "$OUT"
+            echo "::error::сертификат не совпадает с выпущенными версиями — обновление не встанет поверх игры"; exit 1; }
+          "$BT/aapt2" dump badging "$OUT" | head -1
+          sha256sum "$OUT"
+          echo "out=$OUT" >> "$GITHUB_OUTPUT"
+
+      - name: Убрать ключ
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.jks"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-apk
+          path: ${{ steps.sign.outputs.out }}
+
+      - name: В apk/
+        env:
+          OUT: ${{ steps.sign.outputs.out }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT"
+          git commit -m "APK $(basename "$OUT") подписан"
+          git push
