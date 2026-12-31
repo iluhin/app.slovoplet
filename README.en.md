@@ -37,6 +37,9 @@ You have five attempts. Modes:
   letters. Whoever guesses in fewer attempts wins; on a tie, the faster one.
   Quick match with a random opponent or a table for a friend by link,
   rematch and a separate duel rating.
+- **Blitz** — three minutes to make as many words as you can: two or three
+  letters are already open, and any word from the dictionary will do. It has
+  its own rating.
 - **Friends** — pick your own word and send the link: the table shows which
   of your friends is the sharpest, and the winner can get a prize — a note
   or a medal on their profile.
@@ -80,7 +83,7 @@ Both themes are on the website and in the app.
 - **Opens on a home screen that invites you to play.** One screen: a question,
   a button and three navigation links. An unfinished game opens immediately,
   with no extra steps.
-- **Nothing extra.** Under 1 MB, with no ads or trackers. The game does not
+- **Nothing extra.** Under 1.5 MB, with no ads or trackers. The game does not
   request any permissions you have to grant — no camera, contacts, location
   or package installation permissions.
 - **Links open in the game.** A duel link or a friend's word opens straight

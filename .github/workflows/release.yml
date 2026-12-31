@@ -22,7 +22,7 @@ on:
         required: false
         default: ''
       file:
-        description: 'Или файл из репозитория, например apk/5bukv-2.2.apk'
+        description: 'Или файл из репозитория, например apk/slovoplet-2.9.2.apk'
         required: false
         default: ''
       sha256:

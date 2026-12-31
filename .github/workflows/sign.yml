@@ -20,9 +20,8 @@ on:
   workflow_dispatch:
     inputs:
       file:
-        description: 'Неподписанный файл, например apk/unsigned/slovoplet-2.8.4-31-unsigned.apk'
+        description: 'Неподписанный файл, например apk/unsigned/slovoplet-2.9.3-37-unsigned.apk'
         required: true
-        default: 'apk/unsigned/slovoplet-2.8.4-31-unsigned.apk'
 
 permissions:
   contents: write

@@ -37,6 +37,9 @@ Tienes cinco intentos. Modos:
   Gana quien acierta en menos intentos; en caso de empate, el más rápido.
   Partida rápida con un rival al azar o una mesa para un amigo por enlace,
   revancha y una clasificación propia de duelos.
+- **Blitz** — tres minutos para formar todas las palabras que puedas: dos o
+  tres letras ya están abiertas y vale cualquier palabra del diccionario.
+  Tiene su propia clasificación.
 - **Amigos** — elige tu propia palabra y envía el enlace: la tabla mostrará
   cuál de tus amigos es el más culto, y al primer puesto se le puede dar un
   premio: una dedicatoria o una medalla en el perfil.
@@ -81,7 +84,7 @@ Ambos temas están en el sitio web y en la aplicación.
 - **Se abre en una pantalla de inicio que invita a jugar.** Una sola pantalla:
   una pregunta, un botón y tres enlaces de navegación. Las partidas sin terminar
   se abren directamente, sin pasos adicionales.
-- **Nada de más.** Menos de 1 MB, sin publicidad ni rastreadores. El juego no
+- **Nada de más.** Menos de 1,5 MB, sin publicidad ni rastreadores. El juego no
   solicita ningún permiso que tengas que conceder: ni cámara, ni contactos,
   ni ubicación, ni instalación de paquetes.
 - **Los enlaces se abren en el juego.** El enlace a un duelo o a la palabra
