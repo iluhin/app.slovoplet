@@ -1,1 +1,1 @@
-Словоплёт · [5bukv.iluh.in](https://5bukv.iluh.in/) · © Илья Анисимов, [iluh.in](https://iluh.in)
+Словоплёт · [slovoplet.iluh.in](https://slovoplet.iluh.in/) · © Илья Анисимов, [iluh.in](https://iluh.in)

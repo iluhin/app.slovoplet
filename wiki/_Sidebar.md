@@ -10,4 +10,4 @@
 
 ---
 
-🌐 [Играть](https://5bukv.iluh.in/)
+🌐 [Играть](https://slovoplet.iluh.in/)

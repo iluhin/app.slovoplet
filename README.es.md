@@ -9,8 +9,8 @@
 **Adivina la palabra de cinco letras.** Diccionario ruso, clasificación, ocho temas —
 y un juego que sigue funcionando en el metro.
 
-[**▶ Jugar en el navegador**](https://5bukv.iluh.in/) ·
-[**⬇ Descargar para Android**](https://5bukv.iluh.in/update.php?a=download) ·
+[**▶ Jugar en el navegador**](https://slovoplet.iluh.in/) ·
+[**⬇ Descargar para Android**](https://slovoplet.iluh.in/update.php?a=download) ·
 [**📖 Wiki**](../../wiki)
 
 </div>
@@ -57,7 +57,7 @@ Ocho temas: seis esquemas de color tranquilos y dos con carácter.
   gotas en el cristal y filas que se mojan, gorros de nieve y hielo cuando
   hiela. Para quien tiene perfil. La ciudad la determina nuestro propio
   servidor con su propia base de datos, sin pedir la ubicación y sin
-  enviar tu dirección a nadie ([detalles](https://5bukv.iluh.in/privacy.html)).
+  enviar tu dirección a nadie ([detalles](https://slovoplet.iluh.in/privacy.html)).
 
 Ambos temas están en el sitio web y en la aplicación.
 
@@ -90,7 +90,7 @@ Ambos temas están en el sitio web y en la aplicación.
 - **Requiere** Android 7.0 o posterior.
 
 Descarga el archivo de la [página de versiones](../../releases) o directamente
-[del sitio web](https://5bukv.iluh.in/update.php?a=download): está firmado con
+[del sitio web](https://slovoplet.iluh.in/update.php?a=download): está firmado con
 la misma clave, por lo que la actualización se instala sobre el juego existente.
 
 ## Ordenador e iPhone
@@ -101,7 +101,7 @@ pantalla de inicio, y arranca sin conexión.
 
 - **Windows.** Se está preparando la publicación en Microsoft Store; los
   paquetes ya compilados están en [`msstore/`](msstore/). Mientras tanto,
-  abre [el juego](https://5bukv.iluh.in) en Edge y pulsa el icono de
+  abre [el juego](https://slovoplet.iluh.in) en Edge y pulsa el icono de
   instalación de la barra de direcciones: es exactamente la misma aplicación.
 - **iPhone y iPad.** No hay una aplicación independiente: «Поделиться»
   (Compartir) → «На экран „Домой“» (Añadir a la pantalla de inicio).
@@ -112,14 +112,12 @@ La versión para Windows tiene algo que el APK no tiene: el paquete no
 contiene una copia del juego, sino la dirección del sitio web, así que las
 nuevas versiones llegan solas, sin actualizar la aplicación.
 
-## AppGallery
+## Si tu versión es anterior a la 2.9.1
 
-En AppGallery el juego sale con otro nombre de paquete:
-`com.iluhin.slovoplet` en lugar de `com.iluhin.fiveletters`, porque la tienda
-no cedió el original. Eso significa que la versión de AppGallery no se
-actualizará a la del sitio web ni al revés, y que ambas pueden convivir en el
-mismo teléfono. El perfil y las estadísticas son los mismos en cualquier
-caso: están en el servidor.
+Desde la 2.9.1 el nombre del paquete es `com.iluhin.slovoplet`; antes, en el
+sitio web, era `com.iluhin.fiveletters`. Para el teléfono es otra aplicación:
+instala la nueva, entra con tu nombre y borra la anterior. El perfil y las
+estadísticas se conservan: están en el servidor.
 
 ## Historial de versiones
 

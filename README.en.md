@@ -9,8 +9,8 @@
 **Guess the five-letter word.** A Russian dictionary, a leaderboard, eight themes —
 and a game that holds up on the subway.
 
-[**▶ Play in your browser**](https://5bukv.iluh.in/) ·
-[**⬇ Download for Android**](https://5bukv.iluh.in/update.php?a=download) ·
+[**▶ Play in your browser**](https://slovoplet.iluh.in/) ·
+[**⬇ Download for Android**](https://slovoplet.iluh.in/update.php?a=download) ·
 [**📖 Wiki**](../../wiki)
 
 </div>
@@ -57,7 +57,7 @@ Eight themes: six calm colour schemes and two with character.
   the glass and rows getting wet, snow caps and ice in frost. For players
   with a profile. Your city is determined by our own server from its own
   database — no location permission, and your address is passed to no one
-  ([details](https://5bukv.iluh.in/privacy.html)).
+  ([details](https://slovoplet.iluh.in/privacy.html)).
 
 Both themes are on the website and in the app.
 
@@ -88,7 +88,7 @@ Both themes are on the website and in the app.
 - **Requires** Android 7.0 or later.
 
 Get the file from the [releases page](../../releases) or directly
-[from the website](https://5bukv.iluh.in/update.php?a=download) — it is signed
+[from the website](https://slovoplet.iluh.in/update.php?a=download) — it is signed
 with the same key, so updates install over the existing game.
 
 ## Desktop and iPhone
@@ -99,7 +99,7 @@ starts without an internet connection.
 
 - **Windows.** A Microsoft Store release is being prepared; the built
   packages are in [`msstore/`](msstore/). Until it is live, open
-  [the game](https://5bukv.iluh.in) in Edge and click the install icon in the
+  [the game](https://slovoplet.iluh.in) in Edge and click the install icon in the
   address bar — it is exactly the same app.
 - **iPhone and iPad.** There is no separate app: «Поделиться» (Share) →
   «На экран „Домой“» (Add to Home Screen).
@@ -110,14 +110,12 @@ The Windows version has one property the APK does not: the package holds the
 address of the website rather than a copy of the game, so new releases reach
 it on their own, with no app update.
 
-## AppGallery
+## If your version is older than 2.9.1
 
-In AppGallery the game ships under a different package name —
-`com.iluhin.slovoplet` instead of `com.iluhin.fiveletters` — because the
-store would not hand over the original one. That means the AppGallery build
-will not update to the one from the website and vice versa, and both can sit
-on the same phone. Your profile and statistics are shared either way: they
-live on the server.
+Since 2.9.1 the package name is `com.iluhin.slovoplet`; builds from the website
+used to be `com.iluhin.fiveletters`. To your phone that is a separate app:
+install the new one, sign in with your name and remove the old one. Your
+profile and statistics are kept: they live on the server.
 
 ## Version history
 

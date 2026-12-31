@@ -49,7 +49,7 @@ permissions:
   contents: write
 
 env:
-  SITE: https://5bukv.iluh.in
+  SITE: https://slovoplet.iluh.in
 
 jobs:
   release:
