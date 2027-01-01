@@ -76,16 +76,16 @@ Both themes are on the website and in the app.
 - **Fair timing.** The timer runs only while the game is open on screen:
   minimize it and the timer stops. A game stretched out by long pauses does not
   count toward your personal best time, so records can be compared fairly.
-- **Lets you know about updates.** New versions are announced in the game,
-  with a version number, file size and changelog. Your browser downloads the
-  file and offers to install it. If you installed the game from a store, the
-  store handles updates.
+- **Updates itself.** New versions download inside the game, without a browser.
+  Android asks for permission once; after that, on Android 12 and later, updates
+  install with no dialogs while the game is minimized. If you installed the game
+  from a store, the store handles updates.
 - **Opens on a home screen that invites you to play.** One screen: a question,
   a button and three navigation links. An unfinished game opens immediately,
   with no extra steps.
 - **Nothing extra.** Under 1.5 MB, with no ads or trackers. The game does not
-  request any permissions you have to grant — no camera, contacts, location
-  or package installation permissions.
+  ask for your camera, contacts or location; the only permission it requests is
+  to install its own updates.
 - **Links open in the game.** A duel link or a friend's word opens straight
   in the app, and «Send» opens the system share sheet.
 - **Requires** Android 7.0 or later.

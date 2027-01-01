@@ -77,16 +77,16 @@ Ambos temas están en el sitio web y en la aplicación.
   está abierto en pantalla: al minimizarlo, se detiene. Una partida alargada
   por pausas prolongadas no cuenta para tu récord personal de tiempo, por lo
   que los récords son comparables.
-- **Avisa de las actualizaciones.** El juego anuncia las nuevas versiones
-  con su número, tamaño y lista de cambios. El navegador descarga el archivo
-  y ofrece instalarlo. Si instalaste el juego desde una tienda, esa tienda
-  se encarga de actualizarlo.
+- **Se actualiza solo.** Las nuevas versiones se descargan dentro del juego,
+  sin navegador. Android pide permiso una sola vez; después, en Android 12 o
+  posterior, se instalan sin ventanas mientras el juego está minimizado. Si lo
+  instalaste desde una tienda, esa tienda se encarga de actualizarlo.
 - **Se abre en una pantalla de inicio que invita a jugar.** Una sola pantalla:
   una pregunta, un botón y tres enlaces de navegación. Las partidas sin terminar
   se abren directamente, sin pasos adicionales.
 - **Nada de más.** Menos de 1,5 MB, sin publicidad ni rastreadores. El juego no
-  solicita ningún permiso que tengas que conceder: ni cámara, ni contactos,
-  ni ubicación, ni instalación de paquetes.
+  pide acceso a la cámara, los contactos ni la ubicación; el único permiso que
+  solicita es instalar sus propias actualizaciones.
 - **Los enlaces se abren en el juego.** El enlace a un duelo o a la palabra
   de un amigo abre directamente la aplicación, y «Enviar» abre el menú del
   sistema para compartir.
